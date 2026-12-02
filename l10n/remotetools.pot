@@ -50,22 +50,6 @@ msgstr ""
 msgid "Couldn't generate token, related contact might be deleted or has no proper hash"
 msgstr ""
 
-#: CRM/Remotetools/Upgrader.php
-msgid "Used by CiviRemote to map CiviCRM contacts to remote users or contacts."
-msgstr ""
-
-#: CRM/Remotetools/Upgrader.php
-msgid "Remote Contact"
-msgstr ""
-
-#: CRM/Remotetools/Upgrader.php
-msgid "Multiple identity types 'remote_contact' contact exist in IdentityTracker's types! Please fix!"
-msgstr ""
-
-#: CRM/Remotetools/Upgrader.php
-msgid "Warning"
-msgstr ""
-
 #: Civi/RemoteContact/GetFieldsEvent.php
 msgid "The profile could not be determined."
 msgstr ""
@@ -182,8 +166,40 @@ msgstr ""
 msgid "Phone"
 msgstr ""
 
+#: managed/CustomGroup_remote_contact_data.mgd.php
+msgid "RemoteContact Information"
+msgstr ""
+
+#: managed/CustomGroup_remote_contact_data.mgd.php
+msgid "Remote Contact Roles"
+msgstr ""
+
+#: managed/CustomGroup_remote_contact_data.mgd.php
+msgid "CiviRemote User"
+msgstr ""
+
+#: managed/CustomGroup_remote_contact_data.mgd.php
+msgid "Contact has a CiviRemote-ID, or has had them in the past"
+msgstr ""
+
+#: managed/CustomGroup_remote_contact_data.mgd.php
+msgid "Remote Roles"
+msgstr ""
+
 #: managed/Navigation_civi_remote_settings.mgd.php
 msgid "CiviRemote"
+msgstr ""
+
+#: managed/OptionValue_CRM_Xcm_Matcher_IdTrackerRemoteIdMatcher.mgd.php
+msgid "Identity Tracker: Remote Contact ID"
+msgstr ""
+
+#: managed/OptionValue_remote_contact.mgd.php
+msgid "Remote Contact"
+msgstr ""
+
+#: managed/OptionValue_remote_contact.mgd.php
+msgid "Used by the RemoteTools extension to map CiviCRM contacts to remote users."
 msgstr ""
 
 #: remotetools.php

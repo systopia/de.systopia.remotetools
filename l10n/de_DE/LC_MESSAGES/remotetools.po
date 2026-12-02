@@ -77,28 +77,6 @@ msgstr ""
 "Token konnte nicht generiert werden, der zugehörige Kontakt ist "
 "möglicherweise gelöscht oder hat keinen passenden Hash"
 
-#: CRM/Remotetools/Upgrader.php
-msgid "Used by CiviRemote to map CiviCRM contacts to remote users or contacts."
-msgstr ""
-"Von CiviRemote verwendet, um CiviCRM-Kontakte auf entfernte Benutzer oder "
-"Kontakte abzubilden."
-
-#: CRM/Remotetools/Upgrader.php
-msgid "Remote Contact"
-msgstr "Entfernter Kontakt"
-
-#: CRM/Remotetools/Upgrader.php
-msgid ""
-"Multiple identity types 'remote_contact' contact exist in IdentityTracker's "
-"types! Please fix!"
-msgstr ""
-"Der Identitätstyp \"remote_contact\" existiert mehrfach in den "
-"IdentityTracker-Typen! Bitte korrigieren!"
-
-#: CRM/Remotetools/Upgrader.php
-msgid "Warning"
-msgstr "Warnung"
-
 #: Civi/RemoteContact/GetFieldsEvent.php
 msgid "The profile could not be determined."
 msgstr "Das Profil konnte nicht ermittelt werden."
@@ -188,7 +166,7 @@ msgstr ""
 
 #: api/v3/RemoteContact/GetSelf.php
 msgid "Your own contact could not be identified"
-msgstr "Ihr eigener Kontakt konnte nicht identifiziert werden."
+msgstr "Ihr eigener Kontakt konnte nicht identifiziert werden"
 
 #: api/v3/RemoteContact/Getfields.php
 msgid "Remote Contact Identification"
@@ -232,9 +210,44 @@ msgstr "E-Mail"
 msgid "Phone"
 msgstr "Telefon"
 
+#: managed/CustomGroup_remote_contact_data.mgd.php
+msgid "RemoteContact Information"
+msgstr "RemoteContact Information"
+
+#: managed/CustomGroup_remote_contact_data.mgd.php
+msgid "Remote Contact Roles"
+msgstr "Remote-Kontakt-Rollen"
+
+#: managed/CustomGroup_remote_contact_data.mgd.php
+msgid "CiviRemote User"
+msgstr "CiviRemote-Benutzer"
+
+#: managed/CustomGroup_remote_contact_data.mgd.php
+msgid "Contact has a CiviRemote-ID, or has had them in the past"
+msgstr "Kontakt hat eine CiviRemote-ID oder hatte sie in der Vergangenheit"
+
+#: managed/CustomGroup_remote_contact_data.mgd.php
+msgid "Remote Roles"
+msgstr "Remote-Rollen"
+
 #: managed/Navigation_civi_remote_settings.mgd.php
 msgid "CiviRemote"
 msgstr "CiviRemote"
+
+#: managed/OptionValue_CRM_Xcm_Matcher_IdTrackerRemoteIdMatcher.mgd.php
+msgid "Identity Tracker: Remote Contact ID"
+msgstr "Identity Tracker: Entfernte Kontakt-ID"
+
+#: managed/OptionValue_remote_contact.mgd.php
+msgid "Remote Contact"
+msgstr "Entfernter Kontakt"
+
+#: managed/OptionValue_remote_contact.mgd.php
+msgid ""
+"Used by the RemoteTools extension to map CiviCRM contacts to remote users."
+msgstr ""
+"Von der RemoteTools-Erweiterung verwendet, um CiviCRM-Kontakte auf entfernte "
+"Benutzer abzubilden."
 
 #: remotetools.php
 msgid "CiviRemote: Match and link contacts"
@@ -267,4 +280,4 @@ msgstr "CiviRemote: Kontakte ändern"
 
 #: remotetools.php
 msgid "Update information of remote contacts."
-msgstr "Informationen von entfernten Kontakten ändern"
+msgstr "Informationen von entfernten Kontakten ändern."
